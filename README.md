@@ -2,6 +2,7 @@
 
 Standalone Retro-Go SD homebrew video player for the Game & Watch.
 Author: **dadagm**
+
 ![screenshot](./pcover-preview.png)
 
 - Version: `v1.0.1` (single source of truth: `CORE_VERSION` in the Makefile)
