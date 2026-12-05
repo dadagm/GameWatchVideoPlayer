@@ -3,7 +3,8 @@
 Standalone Retro-Go SD homebrew video player for the Game & Watch.
 Author: **dadagm**
 
-![screenshot](./pcover-preview.png)
+![screenshot](./cover-preview.png)
+
 
 - Version: `v1.0.1` (single source of truth: `CORE_VERSION` in the Makefile)
 - 320×240 playback, light-green and light-red skins, EN / 简体中文 UI
